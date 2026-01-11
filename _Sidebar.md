@@ -1,8 +1,8 @@
 
-# Wiki Navigation
+# 导航
 
 - [主页](Home)
-- [LaTeX 环境配置]()
+- [LaTeX 环境配置](install-latex)
 - [文档元素]()
 - [数学公式]()
 - [样式设定]()
