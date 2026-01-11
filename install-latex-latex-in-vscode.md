@@ -114,4 +114,4 @@
 - **`Latex > Auto Build > Run`**：设为 `never`。此时，保存文件、改动文件都不会触发自动编译。
 - **`Latex > Auto Clean > Run`**：设为 `never`。部分附属文件对 tex 文件分阶段编译、bug 修改至关重要。设为 `never` 后，附属文件的清理归为手动操作。
 
-![](/figures/settings-in-vscode.png)
+![](figures/settings-in-vscode.png)
