@@ -1,4 +1,7 @@
 
+- [返回上一级](install-latex)
+- [返回主页](Home)
+
 # 在 VSCode 中配置 LaTeX 环境
 
 > 在 VSCode 上使用 LaTeX 有种“先苦后甜”的感觉：前期配置是较为复杂的，但配置成功后，VSCode 带来的各种效率提升是令人愉悦的。
