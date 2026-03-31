@@ -4,6 +4,6 @@
 
 # 论文规范相关
 
-- [【UPDATED】被CNKI/VIP收录前的处理](format--before-being-included.md)
+- [【UPDATED】被CNKI/VIP收录前的处理](format--before-being-included)
 
 
