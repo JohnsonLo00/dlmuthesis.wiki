@@ -10,3 +10,5 @@
 - [学科相关]()
 - [论文规范相关]()
 - [外部工具使用]()
+
+- [<font style=background:yellow>临时测试</font>](install-latex)
